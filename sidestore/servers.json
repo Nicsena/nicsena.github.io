@@ -1,0 +1,8 @@
+{
+    "servers": [
+        {
+            "name": "My Mac (Local)",
+            "address": "http://10.0.0.204:6969"
+        }
+    ]
+}
